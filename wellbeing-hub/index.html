@@ -1,49 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="google-site-verification" content="abc123xyz456" />
-  <title>WellBeing Hub</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WellBeing Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
+
 <body>
 
-  <!-- ===== NAVBAR ===== -->
-  <nav class="navbar" id="navbar">
-    <div class="nav-brand" onclick="navigate('home')" role="button" tabindex="0">
-      <span class="brand-hex">✦</span>
-      <span class="brand-name">WellBeing<span class="brand-dot">Hub</span></span>
-    </div>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand" onclick="navigate('home')" role="button" tabindex="0">
+            <span class="brand-hex">✦</span>
+            <span class="brand-name">WellBeing<span class="brand-dot">Hub</span></span>
+        </div>
 
-    <div class="nav-links" id="navLinks">
-      <a href="#home"     class="nav-link active" data-page="home">Home</a>
-      <a href="#services" class="nav-link" data-page="services">Services</a>
-      <a href="#events"   class="nav-link" data-page="events">Events</a>
-      <a href="#booking"  class="nav-link" data-page="booking">Booking</a>
-      <a href="#contact"  class="nav-link" data-page="contact">Contact</a>
-      <a href="#news"     class="nav-link" data-page="news">Journal</a>
-    </div>
+        <div class="nav-links" id="navLinks">
+            <a href="#home" class="nav-link active" data-page="home">Home</a>
+            <a href="#services" class="nav-link" data-page="services">Services</a>
+            <a href="#events" class="nav-link" data-page="events">Events</a>
+            <a href="#booking" class="nav-link" data-page="booking">Booking</a>
+            <a href="#contact" class="nav-link" data-page="contact">Contact</a>
+            <a href="#news" class="nav-link" data-page="news">Journal</a>
+        </div>
 
-    <div class="nav-right">
-      <button class="nav-cta" onclick="navigate('booking')">Begin Journey</button>
-      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <div class="nav-right">
+            <button class="nav-cta" onclick="navigate('booking')">Begin Journey</button>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
         <span></span><span></span><span></span>
       </button>
-    </div>
-  </nav>
+        </div>
+    </nav>
 
-  <!-- ===== APP ===== -->
-  <main id="app" aria-live="polite"></main>
+    <!-- ===== APP ===== -->
+    <main id="app" aria-live="polite"></main>
 
-  <!-- ===== TOAST ===== -->
-  <div id="toast" class="toast" role="alert"></div>
+    <!-- ===== TOAST ===== -->
+    <div id="toast" class="toast" role="alert"></div>
 
-  <script src="js/config.js"></script>
-  <script src="js/app.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/app.js"></script>
 </body>
+
 </html>
